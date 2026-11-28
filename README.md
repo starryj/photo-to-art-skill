@@ -154,6 +154,58 @@ photo-to-art/
 | D-15 | 三条双解题裁定：#12 拒、#22 降级、#27 如实说 |
 | D-16 | 豆包桌面端通道不写进技能 |
 
+## 给 Agent 的安装说明
+
+如果你是一个 Agent，要替用户把本技能装进宿主，按三步做。只需要编译产物，仓库里的实测图不必拉。
+
+**1）稀疏克隆，只下 `out/dist/photo-to-art/`**
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/starryj/photo-to-art-skill.git
+cd photo-to-art-skill
+git sparse-checkout set out/dist/photo-to-art
+```
+
+**2）复制到技能根**（目标目录名必须是 `photo-to-art`）
+
+```bash
+# DSH
+cp -r out/dist/photo-to-art ~/.dsh/skills/
+# Claude Code
+cp -r out/dist/photo-to-art ~/.claude/skills/
+# 其他宿主：放到任意技能根即可
+```
+
+Windows 上也可以不复制，直接挂 junction：
+
+```powershell
+New-Item -ItemType Junction -Path "$HOME\.dsh\skills\photo-to-art" -Target "<克隆路径>\out\dist\photo-to-art"
+```
+
+**3）校验**
+
+目标目录里应当有：
+
+```
+photo-to-art/
+├─ SKILL.md
+└─ references/
+   ├─ overview.md  glossary.md  cheatsheet.md  capability-index.md
+   └─ capabilities/  art-direction.md  render-check.md
+```
+
+读到 `SKILL.md` frontmatter 里的 `name: photo-to-art` 就算装好；不做任何联网或安装依赖的操作。
+
+不想克隆也行：下载仓库 ZIP 或 Release 包，只解压 `out/dist/photo-to-art` 这一个目录。
+
+装好后可以用这几句验证是否触发：「把这张照片画成水墨」「这张适合木刻还是水彩」「画成画，但别把构图改掉」。
+
+## 构建工具与致谢
+
+本包的编译、校验与产物结构由 [cangjie-skill](https://github.com/kangarooking/cangjie-skill) v2.5.0 完成（MIT License，作者 kangarooking）：`.cangjie/capabilities/` 下的 `verified.yaml`、两张卡与 `book/` 由它编译成 `out/dist/photo-to-art` 的 single 变体，并负责 schema 校验、预算检查与原子发布。感谢作者把这套「把长内容蒸馏成可执行技能」的工具链开源。
+
+说明：本仓库**不分发 cangjie-skill 的源代码**，只分发由它生成的产物；要自己重新编译，请按上游仓库的 MIT 许可安装使用。
+
 ## 许可
 
 [PolyForm Noncommercial 1.0.0](LICENSE)（`PolyForm-Noncommercial-1.0.0`）。
