@@ -1,0 +1,414 @@
+{
+  "image": {
+    "path": "G:\\AI_Workspace\\04-MadeMySkills\\photo-to-art\\out\\exp\\dsc-4003-pencil-jimeng-1.png",
+    "px": [
+      1872,
+      1248
+    ],
+    "ratio": 1.5,
+    "ratio_label": "3:2",
+    "icc_bytes": 0,
+    "work_px": [
+      1400,
+      933
+    ],
+    "note": "比例与 ICC 来自文件；ICC 为空时，色相读数按 sRGB 解释"
+  },
+  "hue_families": {
+    "blue": 0.0,
+    "neutral": 0.9998,
+    "warm": 0.0,
+    "other": 0.0002,
+    "note": "blue=hue195–260&S≥.22；neutral=S<.22；warm=L>55&hue15–65&C>18"
+  },
+  "thirds": {
+    "vertical_mean_L": [
+      82.6,
+      81.0,
+      78.9
+    ],
+    "vertical_dark_frac_Lt30": [
+      0.008,
+      0.027,
+      0.029
+    ],
+    "horizontal_mean_L": [
+      89.0,
+      80.2,
+      73.3
+    ],
+    "note": "vertical=左/中/右（沿 x 切）；horizontal=上/中/下（沿 y 切）"
+  },
+  "tone": {
+    "L_p5": 46.6,
+    "L_median": 86.6,
+    "L_p99": 94.3,
+    "span_ratio": 2.0,
+    "note": "span_ratio=p99/p5，>3 算硬光或高反差，<1.6 算平"
+  },
+  "bright_pools": {
+    "area_frac": 0.5785,
+    "count": 3,
+    "top": [
+      {
+        "area_px": 470208,
+        "area_frac": 0.35998,
+        "cx": 0.489,
+        "cy": 0.193,
+        "x0": 0.0,
+        "y0": 0.0,
+        "x1": 0.999,
+        "y1": 0.451,
+        "mean_L": 88.6,
+        "mean_C": 4.9,
+        "mean_rgb255": [
+          226,
+          222,
+          213
+        ]
+      },
+      {
+        "area_px": 50317,
+        "area_frac": 0.03852,
+        "cx": 0.492,
+        "cy": 0.522,
+        "x0": 0.136,
+        "y0": 0.489,
+        "x1": 0.871,
+        "y1": 0.558,
+        "mean_L": 85.5,
+        "mean_C": 5.3,
+        "mean_rgb255": [
+          219,
+          214,
+          204
+        ]
+      },
+      {
+        "area_px": 23829,
+        "area_frac": 0.01824,
+        "cx": 0.786,
+        "cy": 0.399,
+        "x0": 0.636,
+        "y0": 0.28,
+        "x1": 0.874,
+        "y1": 0.459,
+        "mean_L": 86.8,
+        "mean_C": 5.4,
+        "mean_rgb255": [
+          222,
+          217,
+          207
+        ]
+      }
+    ],
+    "note": "L>85 且 S<0.35 的连通块，按面积降序；「亮池」就是这里最大的那几块"
+  },
+  "chroma_peaks": {
+    "area_frac": 0.0,
+    "count": 0,
+    "top": [],
+    "note": "C>40 且 L>60；画面里最高的那点色度往往就藏在这几块里（窗光/灯/彩色墙）"
+  },
+  "warm_blobs": {
+    "count": 0,
+    "top": [],
+    "note": "暖点=hue15–65&C>18&L>55；按面积降序，最多 5 个"
+  },
+  "dark_masses": {
+    "area_frac": 0.0127,
+    "top": [
+      {
+        "area_px": 3137,
+        "area_frac": 0.0024,
+        "cx": 0.573,
+        "cy": 0.852,
+        "x0": 0.55,
+        "y0": 0.78,
+        "x1": 0.596,
+        "y1": 0.938
+      },
+      {
+        "area_px": 2028,
+        "area_frac": 0.00155,
+        "cx": 0.439,
+        "cy": 0.87,
+        "x0": 0.421,
+        "y0": 0.811,
+        "x1": 0.461,
+        "y1": 0.949
+      },
+      {
+        "area_px": 1252,
+        "area_frac": 0.00096,
+        "cx": 0.921,
+        "cy": 0.922,
+        "x0": 0.904,
+        "y0": 0.879,
+        "x1": 0.944,
+        "y1": 0.969
+      }
+    ],
+    "note": "L<25 的连通块，用来判断画面重量落在哪一区"
+  },
+  "neutral_anchor": {
+    "area_frac": 0.1728,
+    "mean_L": 62.4,
+    "note": "S<0.15 且 35<L<75；色彩诊断里的「中性锚」应在这里找"
+  },
+  "gradient_peaks": {
+    "row_peaks": [
+      {
+        "pos": 0.634,
+        "strength": 14.48
+      },
+      {
+        "pos": 0.489,
+        "strength": 11.98
+      },
+      {
+        "pos": 0.464,
+        "strength": 10.58
+      }
+    ],
+    "col_peaks": [
+      {
+        "pos": 0.887,
+        "strength": 6.64
+      },
+      {
+        "pos": 0.112,
+        "strength": 5.8
+      },
+      {
+        "pos": 0.132,
+        "strength": 5.11
+      }
+    ],
+    "note": "pos 为归一化 y（行）或 x（列）；峰值=该行/列的平均明度梯度。这里报的是「最强的横向/纵向分割线」，不等于地平线——地平线要回图里认。"
+  },
+  "rule_of_thirds_check": {
+    "main_vertical_x": 0.887,
+    "nearest": "2/3",
+    "delta": 0.22,
+    "band": "不成立",
+    "usable_claim": "仅接近，不得记「压线」",
+    "note": "严格带 ±0.02（记「压线」）、宽松带 ±0.04（记「接近」）；两条参考线都近时不得断言用了黄金分割；要断言「刻意用了某条分割」必须另有意图证据（同作者多张同落点、拍摄时调过机位）"
+  },
+  "main_horizontal_line": {
+    "nearest": "5/8",
+    "delta": 0.009,
+    "band": "命中",
+    "usable_claim": "落在带内",
+    "y": 0.634
+  },
+  "tolerance": {
+    "principle": "数值如实报，判断带带宽：命中 / 接近 / 不成立三档；「刻意使用」另需意图证据，带内不等于用了",
+    "line_pos": {
+      "strict": 0.02,
+      "loose": 0.04,
+      "unit": "归一化坐标"
+    },
+    "area_frac": {
+      "strict": 0.03,
+      "loose": 0.05,
+      "unit": "面积占比（百分点）"
+    },
+    "hue_delta": {
+      "near_complement": 8,
+      "adjacent": 15,
+      "invalid_over": 30,
+      "unit": "度"
+    },
+    "tone_span": {
+      "strict": 0.5,
+      "unit": "倍数（6.15 记作约 6:1）"
+    },
+    "dim_score": {
+      "strict": 1,
+      "unit": "分（每维 ±1，总分 ±3）"
+    },
+    "report_style": "总分写区间（如 77，74–80）；同批比较只在区间不重叠时判高低"
+  },
+  "edge_intrusion": {
+    "ratio_vs_mean_gradient": {
+      "top": 0.31,
+      "bottom": 1.09,
+      "left": 0.82,
+      "right": 0.4
+    },
+    "note": "与该图平均梯度比；>1.6 说明该边有建筑/主体被切，值得考虑裁掉或补边"
+  },
+  "subject_candidates": {
+    "list": [
+      {
+        "tag": "dark",
+        "cx": 0.573,
+        "cy": 0.852,
+        "area_frac": 0.0024,
+        "height_frac": 0.158,
+        "width_frac": 0.046
+      },
+      {
+        "tag": "dark",
+        "cx": 0.439,
+        "cy": 0.87,
+        "area_frac": 0.00155,
+        "height_frac": 0.138,
+        "width_frac": 0.04
+      }
+    ],
+    "note": "height_frac<0.08 的块多半是细节而非主体（人、灯、窗）"
+  },
+  "probes": {
+    "regions": {
+      "sky_top": {
+        "box": [
+          0.0,
+          0.0,
+          1.0,
+          0.08
+        ],
+        "L": 89.2,
+        "C": 4.6,
+        "S": 0.055,
+        "hue": 40.1,
+        "rgb255": [
+          228,
+          224,
+          215
+        ]
+      },
+      "foreground_bottom": {
+        "box": [
+          0.0,
+          0.9,
+          1.0,
+          1.0
+        ],
+        "L": 69.9,
+        "C": 5.2,
+        "S": 0.087,
+        "hue": 33.4,
+        "rgb255": [
+          178,
+          172,
+          164
+        ]
+      },
+      "center": {
+        "box": [
+          0.4,
+          0.4,
+          0.6,
+          0.6
+        ],
+        "L": 80.4,
+        "C": 5.1,
+        "S": 0.071,
+        "hue": 37.6,
+        "rgb255": [
+          205,
+          200,
+          191
+        ]
+      },
+      "left_third": {
+        "box": [
+          0.02,
+          0.3,
+          0.3,
+          0.7
+        ],
+        "L": 81.3,
+        "C": 4.4,
+        "S": 0.061,
+        "hue": 36.2,
+        "rgb255": [
+          207,
+          202,
+          194
+        ]
+      },
+      "right_third": {
+        "box": [
+          0.7,
+          0.3,
+          0.98,
+          0.7
+        ],
+        "L": 79.1,
+        "C": 5.0,
+        "S": 0.069,
+        "hue": 37.2,
+        "rgb255": [
+          201,
+          196,
+          187
+        ]
+      },
+      "upper_right": {
+        "box": [
+          0.7,
+          0.05,
+          0.98,
+          0.3
+        ],
+        "L": 87.2,
+        "C": 4.9,
+        "S": 0.06,
+        "hue": 39.0,
+        "rgb255": [
+          223,
+          218,
+          209
+        ]
+      },
+      "bright_pool": {
+        "box": [
+          0.0,
+          0.0,
+          1.0,
+          0.481
+        ],
+        "L": 87.6,
+        "C": 4.9,
+        "S": 0.06,
+        "hue": 39.6,
+        "rgb255": [
+          224,
+          219,
+          210
+        ]
+      },
+      "dark_top1": {
+        "box": [
+          0.54,
+          0.77,
+          0.606,
+          0.948
+        ],
+        "L": 49.7,
+        "C": 3.6,
+        "S": 0.086,
+        "hue": 32.3,
+        "rgb255": [
+          125,
+          121,
+          116
+        ]
+      }
+    },
+    "note": "区域均值；box 为归一化坐标 (x0,y0,x1,y1)"
+  },
+  "artifacts": {
+    "dir": "G:\\AI_Workspace\\04-MadeMySkills\\photo-to-art\\out\\analysis\\dsc-4003-pencil",
+    "files": [
+      "measure.json",
+      "verify-sheet.jpg",
+      "thirds.jpg",
+      "grid.jpg"
+    ],
+    "note": "先看 verify-sheet.jpg 确认框位，再引用 probes 里的数值"
+  }
+}

@@ -1,0 +1,1 @@
+{"deck_y": 0.632, "deck_dark_frac": 0.398, "beach_top": 0.846, "towers": []}

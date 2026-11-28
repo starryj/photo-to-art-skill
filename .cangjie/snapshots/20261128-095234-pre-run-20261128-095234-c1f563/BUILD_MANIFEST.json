@@ -1,0 +1,32 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\art-direction.md": "9e77071d25a5f6de66a85b94ca0150d96b33a74b73593c3cf4dd5250048f87b4",
+    "references\\capabilities\\render-check.md": "5675a6ea0feecbe92e52b0aec4c1a0facec366022d10b8f87cf4ced87ce5c8e5",
+    "references\\capability-index.md": "516fc57d6dfaa5ae251c95ad0a88fc814fd627bfc412a080d293e3a4b3c59969",
+    "references\\cheatsheet.md": "876f5eda9f30802bf34e611cecaeb3ec7c3953373859c1fecf484f8e2471692d",
+    "references\\glossary.md": "f2c81ee0354c4090aa7311ac97e737b953c5192c82931e447700b613ff3dffd8",
+    "references\\overview.md": "01147938cf8b8c165cf90fd6efd490cb87dd2672c0bf09f126c893de33d31967",
+    "SKILL.md": "6a9a27eb09f1561c378359033277fe84b3bc055192a15d3fc35cff96b58d5367"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.photo-to-art",
+  "bundle_sha256": "b8b009533780202f37fc66222b97e2c7316d17e3a10a9084d19e152cef3f3a9b",
+  "variant": "single",
+  "run_id": "run-20261128-094522-b6b5cb",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 3,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

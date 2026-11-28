@@ -1,0 +1,6 @@
+  skill: .staging-run-20261128-110504-2018bc-photo-to-art   67 行    5037 字节
+
+共扫描 7 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] out\dist\.staging-run-20261128-110504-2018bc-photo-to-art\SKILL.md: name `photo-to-art` 与目录名 `.staging-run-20261128-110504-2018bc-photo-to-art` 不一致
+
+结果: 0 errors, 1 warnings

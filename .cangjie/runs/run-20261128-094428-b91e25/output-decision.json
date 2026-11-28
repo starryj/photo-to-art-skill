@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "requested": "auto",
+  "selected": "single",
+  "decision_policy": "single-first-v1",
+  "skill_budget": 3,
+  "promoted_count": 0,
+  "capability_count": 2,
+  "reasons": [
+    "仅 0 个能力通过晋级门（<3），不满足 pack 推荐条件"
+  ],
+  "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+  "user_confirmed": false,
+  "preserve_strategy_on_update": true
+}

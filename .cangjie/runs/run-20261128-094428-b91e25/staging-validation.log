@@ -1,0 +1,8 @@
+  skill: .staging-run-20261128-094428-b91e25-dist   65 行    4716 字节
+
+共扫描 5 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] out\.staging-run-20261128-094428-b91e25-dist\SKILL.md: name `photo-to-art` 与目录名 `.staging-run-20261128-094428-b91e25-dist` 不一致
+ERROR [broken-ref] out\.staging-run-20261128-094428-b91e25-dist\SKILL.md: `references/overview.md` 不存在
+ERROR [broken-ref] out\.staging-run-20261128-094428-b91e25-dist\SKILL.md: `references/glossary.md` 不存在
+
+结果: 2 errors, 1 warnings

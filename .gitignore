@@ -1,0 +1,7 @@
+# 中间产物与日志（可重跑）
+out/ab/
+out/.staging-*/
+out/dist/
+# Python
+__pycache__/
+*.pyc
