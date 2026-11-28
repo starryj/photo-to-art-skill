@@ -2,6 +2,13 @@
 out/ab/
 out/.staging-*/
 out/dist/
+# 原片与逐图量测目录（含本机绝对路径，不入库）
+out/src/
+out/analysis/*
+!out/analysis/sheet-*.jpg
+!out/analysis/styles-sheet.jpg
+!out/analysis/compare-*
+!out/analysis/*.md
 # Python
 __pycache__/
 *.pyc

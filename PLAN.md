@@ -71,7 +71,7 @@
 | 结构保真（补记） | 同上 | ≥8/10 ｜ **实测 7/12 = 58% 未达**（水墨 −13.0、−9.9，套色木刻 +2.9、赛璐璐 +4.1 漂出容差） |
 | 结构保真 | 10 组同图前后对照，measure_photo 取地平线与主体质心 | ≥8 组在容差内（y ±2%、质心 ±3%、明暗跨度 ≤1 档） |
 | without_skill 对照 | 同题不给卡，比可接受率 | 只报告差值，不设通过线 |
-| 安装 | `My_skills\photo-to-art` → `C:\Users\27669\.dsh\skills\photo-to-art` junction | catalog 可发现 |
+| 安装 | 产物副本 → `~/.dsh/skills/photo-to-art` junction（或任意技能根） | catalog 可发现 |
 
 ---
 
