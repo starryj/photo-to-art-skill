@@ -156,7 +156,11 @@ photo-to-art/
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+[PolyForm Noncommercial 1.0.0](LICENSE)（`PolyForm-Noncommercial-1.0.0`）。
+
+- 可以：个人学习、研究、试验、爱好项目、教学与非营利组织使用，也可修改与分发（须保留许可与署名）。
+- 不可以：任何商业用途，包括拿它做付费服务、产品或商业工作流。
+- 商业授权：在仓库开 issue 联系作者。
 
 ## 已知限制
 
