@@ -4,6 +4,8 @@ out/.staging-*/
 out/dist/
 # 原片与逐图量测目录（含本机绝对路径，不入库）
 out/src/
+out/exp/src/
+out/prompts/
 out/analysis/*
 !out/analysis/sheet-*.jpg
 !out/analysis/styles-sheet.jpg

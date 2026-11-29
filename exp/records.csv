@@ -35,3 +35,12 @@ D4003-3671-oil-db-1,dsc-3671,oil,doubao-desktop,1,out/exp/dsc-3671-oil-doubao-1.
 D4003-3671-pencil-db-1,dsc-3671,pencil,doubao-desktop,1,out/exp/dsc-3671-pencil-doubao-1.png,pencil-v0.1,yes,4,0.2,,6.26,none,0,doubao desktop;p5 lifted 14.4
 D4003-3671-cel-db-1,dsc-3671,cel,doubao-desktop,1,out/exp/dsc-3671-cel-doubao-1.png,cel-v0.2,yes,5,0.0,,16.45,none,0,doubao desktop;watermark AI
 D4003-3671-wood-db-1,dsc-3671,wood,doubao-desktop,1,out/exp/dsc-3671-wood-doubao-1.png,wood-two-block,yes,5,0.0,,16.66,none,0,doubao desktop;watermark AI
+m2472-mono-jh-1,DSC_2472,mono,jimeng-web,1,out/exp/dsc-2472-mono-jimeng-1.png,dsc-2472-mono-v0.1,weak,3/5,n/a,n/a,-23.3,underexposed_1.5stop,0,L_med 24.0 vs 47.3; dark_share 0.714 vs 0.386; 无银盐颗粒
+m2472-ink-jh-1,DSC_2472,ink,jimeng-web,1,out/exp/dsc-2472-ink-jimeng-1.png,dsc-2472-ink-v0.1,pass,4/5,n/a,n/a,+13.5,high_key,0,立面近白 p99=239 留白过度; 墨阶成立
+m2472-wc-jh-1,DSC_2472,wc,jimeng-web,1,out/exp/dsc-2472-wc-jimeng-1.png,dsc-2472-wc-v0.1,pass,5/5,n/a,n/a,+20.5,,0,纸白收边+树雾软边; 层叠可见
+m2472-pen-jh-1,DSC_2472,pen,jimeng-web,1,out/exp/dsc-2472-pen-jimeng-1.png,dsc-2472-pen-v0.1,pass,5/5,n/a,n/a,+6.3,,0,三档线密度全在; 本批最稳
+m2472-wood-jh-1,DSC_2472,wood,jimeng-web,1,out/exp/dsc-2472-wood-jimeng-1.png,dsc-2472-wood-v0.1,pass,5/5,n/a,n/a,-11.9,,0,硬边黑块+露白线; 套色缺 1-2px 错位
+m2472-oil-jh-1,DSC_2472,oil,jimeng-web,1,out/exp/dsc-2472-oil-jimeng-1.png,dsc-2472-oil-v0.1,weak,3/5,n/a,n/a,-2.0,photo_texture_remains,0,笔触只在雨棚/树; 立面竖梃仍照片质感
+m2472-pencil-jh-1,DSC_2472,pencil,jimeng-web,1,out/exp/dsc-2472-pencil-jimeng-1.png,dsc-2472-pencil-v0.1,weak,2/5,n/a,n/a,-5.9,color_intrusion,0,货车暖黄破无彩; 排线被擦抹替代
+m2472-cel-jh-1,DSC_2472,cel,jimeng-web,1,out/exp/dsc-2472-cel-jimeng-1.png,dsc-2472-cel-v0.1,pass,4/5,n/a,n/a,-14.9,no_contour,0,硬边/无纹理/低饱和成立; 缺粗闭合轮廓
+m2472-cel-jh-2,DSC_2472,cel,jimeng-web,2,out/exp/dsc-2472-cel2-jimeng-1.png,dsc-2472-cel2-v0.2,pass,5/5,n/a,n/a,+1.3,,0,"加粗闭合轮廓后成立; ink_line 0.0101->0.0711, L_med 32.4->48.6 (原片 47.3)"
